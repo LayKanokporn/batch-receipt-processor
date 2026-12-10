@@ -1,5 +1,7 @@
 # batch-receipt-processor
 
+[![CI](https://github.com/LayKanokporn/batch-receipt-processor/actions/workflows/ci.yml/badge.svg)](https://github.com/LayKanokporn/batch-receipt-processor/actions/workflows/ci.yml) ![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-3776ab?logo=python&logoColor=white) ![pytest](https://img.shields.io/badge/tested_with-pytest-0a9edc?logo=pytest&logoColor=white)
+
 Processes a folder of spreadsheets on a schedule. Each row names a receipt: the
 tool downloads it from a portal, checks it is a real PDF, emails it, and records
 the row. It survives crashes without sending anything twice.
